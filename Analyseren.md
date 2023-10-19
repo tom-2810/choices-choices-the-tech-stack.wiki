@@ -8,9 +8,17 @@ https://github.com/users/WesleySchorel/projects/8?pane=issue&itemId=39953859
 
 Als framework heb ik het dan natuurlijk over _tromgeroffel..._ **REACT**. Ik ga hier gebruik van maken met Next.js. Dit is het meest gebruikte javascript framework en geeft daarmee ook veel baankans, maar word het veel ingezet omdat het zo goed is? Of misschien simpelweg omdat: veel gebruikt dus veel gebruikt.
 
+Net zoals SvelteKit kan ik met Next.js 13 door middel van file-based-routing de routing van mijn website maken. En de componenten worden server-side gerenderd, wat goed is voor de performance op het apparaat van de client.
+
 ## CMS
 
 Ook heb ik voor een veelgebruikt CMS gekozen die al jaren meegaat. Veel (niet-)developers hebben er weleens mee gewerkt, dus ben ik benieuwd. Het door mij gekozen CMS is: Wordpress.
+
+WordPress maakt zo'n 40% van het populaire web mogelijk en is één van de beste keuzes om websites als een blog, portfolio en forums te maken. Daarnaast is het vaak al bekent bij content beheerders, dan wel eenvoudig te leren, wat een groot voordeel is tegenover bijvoorbeeld Hygraph of Prismic. Verder is WordPress open-source waardoor je het zou kunnen aanpassen om aan specifieke wensen te voldoen. Ik wil daarentegen het standaard WordPress gebruiken, zodat ik WordPress als headless CMS kan toepassen.
+
+## Deployment
+
+Om de mijn project online beschikbaar te stellen voor anderen wil ik Vercel gaan gebruiken. Voorheen heb ik Github pages, Adaptable en Netlify gebruikt, dus Vercel zou weer een nieuwe tool zijn. Aangezien Next.js door het team van Vercel wordt onderhouden, verwacht ik een goede integratie.
 
 ## Bronnen en tutorials
 
