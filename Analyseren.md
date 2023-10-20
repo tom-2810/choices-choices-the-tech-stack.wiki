@@ -16,6 +16,8 @@ Ook heb ik voor een veelgebruikt CMS gekozen die al jaren meegaat. Veel (niet-)d
 
 WordPress maakt zo'n 40% van het populaire web mogelijk en is één van de beste keuzes om websites als een blog, portfolio en forums te maken. Daarnaast is het vaak al bekent bij content beheerders, dan wel eenvoudig te leren, wat een groot voordeel is tegenover bijvoorbeeld Hygraph of Prismic. Verder is WordPress open-source waardoor je het zou kunnen aanpassen om aan specifieke wensen te voldoen. Ik wil daarentegen het standaard WordPress gebruiken, zodat ik WordPress als headless CMS kan toepassen.
 
+Om WordPress te gebruiken als headless CMS, kan ik Local gebruiken. Waarmee ik, zoals de naam al suggereerd, lokaal een WordPress project kan maken. Maar ik wil mijn Next project ook online beschikbaar stellen. Na wat onderzoek te doen heb ik hier een domein naam voor nodig en dan de REST API van WordPress te hosten op een subdomein. Door dan gebruik te maken van de WPGraphQL plugin kan ik een GraphQL query sturen naar mijn API vanuit de front-end (Next.js).
+
 ## Deployment
 
 Om de mijn project online beschikbaar te stellen voor anderen wil ik Vercel gaan gebruiken. Voorheen heb ik Github pages, Adaptable en Netlify gebruikt, dus Vercel zou weer een nieuwe tool zijn. Aangezien Next.js door het team van Vercel wordt onderhouden, verwacht ik een goede integratie.
