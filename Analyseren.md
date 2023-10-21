@@ -23,6 +23,8 @@ Na veel bronnen te benaderen en te overwegen omtrent WordPress en Next.js heb ik
 Ik heb mijn aandacht verlegd naar Dato CMS. 
 Dato is niet self-hosted, waardoor ik er "gewoon" gebruik van maken tijdens het ontwikkelen en hetzelfde geldt voor de content beheerders. win-win-win. Oftewel goed voor de DX en CM.
 
+Ineens kwam ik bij het opzoeken van Dato CMS een ander CMS tegen. [prepr](https://prepr.io/). Dit blijkt een Nederlands bedrijf te zijn gevestigd in Utrecht en op het eerste gezicht zag deze tool er goed uit. Daarnaast hoef ik deze niet zelf te hosten op een server en hebben ze dus een gratis Community plan. Dit is eigenlijk het complete pakket met REST API en GraphQL. Alleen kan je geen video's uploaden, maar deze gebruikte we toch niet voor de vorige versie van Toolgankelijk. Prepr leidt je in met tutorials en stapjes waarmee je wegwijs word met de UI. Het werkt erg prettig en kennis die ik op heb gedaan met Prismic en Hygraph komen goed van pas, mede dankzij de GraphQL ondersteuning. Eerst kreeg ik het niet voor mekaar om onderliggende partners via een overzicht module/pagina op te halen, maar gelukkig hebben ze templates. Door deze te gebruiken en aan te passen begreep ik al snel beter hoe het koppelen van modules werkt. Namelijk met een Content Reference. Waarschijnlijk is het al duidelijk dat ik tot nu toe erg positief ben over Prepr en verwacht dat de klant (Vervoerregio) dit ook zo zal ervaren (hypothetisch natuurlijk).
+
 ## Deployment
 
 Om de mijn project online beschikbaar te stellen voor anderen wil ik Vercel gaan gebruiken. Voorheen heb ik Github pages, Adaptable en Netlify gebruikt, dus Vercel zou weer een nieuwe tool zijn. Aangezien Next.js door het team van Vercel wordt onderhouden, verwacht ik een goede integratie.
