@@ -18,6 +18,11 @@ WordPress maakt zo'n 40% van het populaire web mogelijk en is één van de beste
 
 Om WordPress te gebruiken als headless CMS, kan ik Local gebruiken. Waarmee ik, zoals de naam al suggereerd, lokaal een WordPress project kan maken. Maar ik wil mijn Next project ook online beschikbaar stellen. Na wat onderzoek te doen heb ik hier een domein naam voor nodig en dan de REST API van WordPress te hosten op een subdomein. Door dan gebruik te maken van de WPGraphQL plugin kan ik een GraphQL query sturen naar mijn API vanuit de front-end (Next.js).
 
+Na veel bronnen te benaderen en te overwegen omtrent WordPress en Next.js heb ik besloten dat WordPress voor mij en deze opdrachtgever voor nu niet de juiste tool is. Zoals ik hierboven al zei, is een lokale versie een manier, maar ik wil dit project online zetten. Daarom moet ik de WordPress site óf maandelijks betalen óf een domein hosten. Dit wilde ik bij Vercel doen, maar daarvoor zijn credit card gegevens benodigd... 
+
+Ik heb mijn aandacht verlegd naar Dato CMS. 
+Dato is niet self-hosted, waardoor ik er "gewoon" gebruik van maken tijdens het ontwikkelen en hetzelfde geldt voor de content beheerders. win-win-win. Oftewel goed voor de DX en CM.
+
 ## Deployment
 
 Om de mijn project online beschikbaar te stellen voor anderen wil ik Vercel gaan gebruiken. Voorheen heb ik Github pages, Adaptable en Netlify gebruikt, dus Vercel zou weer een nieuwe tool zijn. Aangezien Next.js door het team van Vercel wordt onderhouden, verwacht ik een goede integratie.
