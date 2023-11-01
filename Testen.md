@@ -1,6 +1,6 @@
 # User eXperience (UX)
 
-⭐⭐⭐
+⭐⭐⭐⭐
 
 Gebruikerservaring (UX) in tech stacks en websites is essentieel, omdat het bepaalt hoe gebruikers ermee omgaan en hoe tevreden ze zijn met de ervaring. Een goede UX is gebruiksvriendelijk, efficiënt en visueel aantrekkelijk. Daarnaast hangt de User Experience erg af van de performance van de website en toegankelijkheid, wat vaak neerkomt op semantic.
 
