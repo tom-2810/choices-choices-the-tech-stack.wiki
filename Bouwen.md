@@ -45,3 +45,7 @@ En ik gebruik mijn `<PartnerCard>` component om de code netjes te houden.
   ))}
 </ul>
 ```
+
+# Prepr
+
+Hierboven had ik het al even over Prepr. Na een aantal CMSen uitgeprobeerd te hebben en telkens tegen een self-hosting of paywall te stuiten kwam ik Prepr tegen. Het is een Nederlands bedrijf. 
