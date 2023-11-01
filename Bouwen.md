@@ -48,4 +48,8 @@ En ik gebruik mijn `<PartnerCard>` component om de code netjes te houden.
 
 # Prepr
 
-Hierboven had ik het al even over Prepr. Na een aantal CMSen uitgeprobeerd te hebben en telkens tegen een self-hosting of paywall te stuiten kwam ik Prepr tegen. Het is een Nederlands bedrijf. 
+Hierboven had ik het al even over Prepr. Na een aantal CMSen uitgeprobeerd te hebben en telkens tegen een self-hosting of paywall te stuiten kwam ik Prepr tegen. Het is een Nederlands bedrijf. Ik hoef deze niet zelf te hosten op een server en ze hebben een gratis Community plan. Dit is eigenlijk het complete pakket met REST API en GraphQL. Alleen kan je geen video's uploaden, maar deze gebruikte we toch niet voor de vorige versie van Toolgankelijk. Prepr leidt je in met tutorials en stapjes waarmee je wegwijs word met de UI. Het werkt erg prettig en kennis die ik op heb gedaan met Prismic en Hygraph komen goed van pas, mede dankzij de GraphQL ondersteuning. Eerst kreeg ik het niet voor mekaar om onderliggende partners via een overzicht module/pagina op te halen, maar gelukkig hebben ze templates. Door deze te gebruiken en aan te passen begreep ik al snel beter hoe het koppelen van modules werkt. Namelijk met een Content Reference. 
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/57ac8ec8-a215-451b-8ae7-e1f96a670d27)
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/c53c31b1-4d15-4c31-b550-27597d80f4c2)
