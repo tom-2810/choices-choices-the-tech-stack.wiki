@@ -22,6 +22,11 @@ const router = useRouter()
 <button onClick={refresh}>Terug naar home</button>
 ```
 
+Voor de rest kan ik gewoon door de interactieve elementen tabben met mijn keyboard, dankzij `<Link>` -> `<a>`.
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/7b56251e-8b85-43c2-9c11-c1522668d1d6)
+
+
 # Developer eXperience (DX)
 
 Developer experience (DX) in tech stacks en websites verwijst naar de manier waarop ontwikkelaars werken met de tools en technologieën (tech-stack) die ze gebruiken om software te ontwikkelen. Een goede DX is essentieel voor het creëren van hoogwaardige software en het verbeteren van de productiviteit van ontwikkelaars.
