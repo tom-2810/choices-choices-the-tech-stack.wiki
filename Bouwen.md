@@ -53,3 +53,7 @@ Hierboven had ik het al even over Prepr. Na een aantal CMSen uitgeprobeerd te he
 ![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/a6522821-83aa-4055-9e5a-e5a1269d7f5a)
 
 ![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/dcb032df-92fa-4738-a3b6-a470a83433e3)
+
+# Belangrijkste bronnen
+
+* https://docs.prepr.io/connecting-front-end-apps/next-quick-start-guide
