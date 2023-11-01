@@ -71,6 +71,7 @@ Het aanmaken van entities gaat erg makkelijk en Prepr heeft overal wel een soort
 
 ![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/8be7a3ce-0c61-450f-99f2-45f3568db481)
 
+Bekijk deze uitleg maar eens: [How to create a content item in Prepr](https://www.youtube.com/watch?v=tu8s_vS_aXI)
 
 # Content management eXperience (CX)
 
