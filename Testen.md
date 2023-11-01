@@ -1,5 +1,6 @@
 # User eXperience (UX)
 
+⭐⭐⭐
 Gebruikerservaring (UX) in tech stacks en websites is essentieel, omdat het bepaalt hoe gebruikers ermee omgaan en hoe tevreden ze zijn met de ervaring. Een goede UX is gebruiksvriendelijk, efficiënt en visueel aantrekkelijk. Daarnaast hangt de User Experience erg af van de performance van de website en toegankelijkheid, wat vaak neerkomt op semantic.
 
 De users zullen interne gebruikers van Vervoerregio Amsterdam zijn, wat de omstandigheden enigszins voorspelbaar maakt. Namelijk relatief snelle apparaten (Surface Studio laptops) en aangezien deze gebruikers hun Toolgankelijk tool kennen, weten ze wat ze qua UI kunnen verwachten.
@@ -35,6 +36,8 @@ Developer experience (DX) in tech stacks en websites verwijst naar de manier waa
 
 ## Next.js
 
+⭐⭐
+
 Next.js verkondigt zichzelf als "The React Framework for the Web". React is nog altijd het meest gebruikte Framework ter wereld en met een grote library is het erg aantrekkelijk om deze tool in te zetten als site-generator. Verder heeft zowel Next.js als React een enorme community en uitgebreide documentatie. Maar nu ik heb kunnen proeven van SvelteKit en Next.js vindt ik Next.js totaal niet fijn werken. Om dit toe te lichten wil ik graag vertellen wat ik wél fijn vind aan SvelteKit:
 * Scoped styling
 * Compiler
@@ -67,6 +70,8 @@ export default function Page() {
 
 ## Prepr
 
+⭐⭐⭐⭐⭐
+
 Het aanmaken van entities gaat erg makkelijk en Prepr heeft overal wel een soort AI docent die alles aan de hand van een voorbeeld je iets uitlegt.
 
 ![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/8be7a3ce-0c61-450f-99f2-45f3568db481)
@@ -75,6 +80,25 @@ Bekijk deze uitleg maar eens: [How to create a content item in Prepr](https://ww
 
 # Content management eXperience (CX)
 
+⭐⭐⭐⭐
+
 Contentmanagementervaring (CMX) is essentieel voor de productiviteit en kwaliteit van contentbeheerders. Een goede CMX maakt het eenvoudig voor contentbeheerders om de tools en technologieën die ze gebruiken te leren, gebruiken en onderhouden. Voor zowel de developer als de content beheerders moet het CMS handig in gebruik zijn en dus eigenlijk twee kanten hebben. Namelijk veel mogelijkheden om data in te delen én een duidelijke UI waarmee content beheerders hun content kunnen opstellen.
 
-Zoals ik hierboven al aangaf heeft Prepr veel tutorials en deze zijn te vinden op hun YouTube kanaal https://www.youtube.com/@preprcms . Voor de content beheerders is zoals de naam al doet vermoeden het beheren van de content hun grootste zorg. Daar hoort geen code bij. Prepr maakt de CX eenvoudig en biedt meerdere talen aan, waaronder Nederlands! 🎊🧀
+Zoals ik hierboven al aangaf heeft Prepr veel tutorials en deze zijn te vinden op hun YouTube kanaal https://www.youtube.com/@preprcms . Voor de content beheerders is zoals de naam al doet vermoeden het beheren van de content hun grootste zorg. Daar hoort geen code bij. Prepr maakt de CX eenvoudig en biedt meerdere talen aan, waaronder Nederlands! 🎊🧀 Voor mijn opdrachtgevers is het al voldoende om een nieuwe partner toe te kunnen voegen wat erg eenvoudig is:
+
+1. Rechtboven "item toevoegen"
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/45dfc41d-d99e-46e7-bea3-1018748a8379)
+
+2. Selecteer "Partner"
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/3195624c-c3e9-4055-b1b8-9b227360b0fd)
+
+3. Vul alle velden in (ik kan als developer ook nog beschrijvingen per field meegeven)
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/924337d6-4fae-4580-9f3e-c52849ea4b5e)
+
+4. Verander de stage naar Done als je deze meteen wilt publishen en klik op "Opslaan en sluiten"
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/e34bead6-d38b-4e63-9b55-bb6857d44c1b)
+
