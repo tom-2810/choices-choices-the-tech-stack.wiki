@@ -2,6 +2,8 @@
 
 Gebruikerservaring (UX) in tech stacks en websites is essentieel, omdat het bepaalt hoe gebruikers ermee omgaan en hoe tevreden ze zijn met de ervaring. Een goede UX is gebruiksvriendelijk, efficiënt en visueel aantrekkelijk. Daarnaast hangt de User Experience erg af van de performance van de website en toegankelijkheid, wat vaak neerkomt op semantic.
 
+De users zullen interne gebruikers van Vervoerregio Amsterdam zijn, wat de omstandigheden enigszins voorspelbaar maakt. Namelijk relatief snelle apparaten (Surface Studio laptops) en aangezien deze gebruikers hun Toolgankelijk tool kennen, weten ze wat ze qua UI kunnen verwachten.
+
 ## Lighthouse audit
 
 ![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/ec1ccbb3-d38f-4a38-888d-e2680f9f3687)
