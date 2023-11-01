@@ -35,3 +35,4 @@ De volgende belangrijke bronnen heb ik tot nu toe bekeken.
 
 * https://nextjs.org/
 * https://wordpress.com/nl/
+* https://docs.prepr.io/connecting-front-end-apps/next-quick-start-guide
