@@ -4,7 +4,7 @@ Gebruikerservaring (UX) in tech stacks en websites is essentieel, omdat het bepa
 
 De users zullen interne gebruikers van Vervoerregio Amsterdam zijn, wat de omstandigheden enigszins voorspelbaar maakt. Namelijk relatief snelle apparaten (Surface Studio laptops) en aangezien deze gebruikers hun Toolgankelijk tool kennen, weten ze wat ze qua UI kunnen verwachten.
 
-## Lighthouse audit
+## Audit
 
 ![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/ec1ccbb3-d38f-4a38-888d-e2680f9f3687)
 
@@ -32,6 +32,38 @@ Voor de rest kan ik gewoon door de interactieve elementen tabben met mijn keyboa
 # Developer eXperience (DX)
 
 Developer experience (DX) in tech stacks en websites verwijst naar de manier waarop ontwikkelaars werken met de tools en technologieën (tech-stack) die ze gebruiken om software te ontwikkelen. Een goede DX is essentieel voor het creëren van hoogwaardige software en het verbeteren van de productiviteit van ontwikkelaars.
+
+## Next.js
+
+Next.js verkondigt zichzelf als "The React Framework for the Web". React is nog altijd het meest gebruikte Framework ter wereld en met een grote library is het erg aantrekkelijk om deze tool in te zetten als site-generator. Verder heeft zowel Next.js als React een enorme community en uitgebreide documentatie. Maar nu ik heb kunnen proeven van SvelteKit en Next.js vindt ik Next.js totaal niet fijn werken. Om dit toe te lichten wil ik graag vertellen wat ik wél fijn vind aan SvelteKit:
+* Scoped styling
+* Compiler
+* Standaard HTML
+* JavaScript tussen de HTML
+
+Next.js heeft net zoals SvelteKit ook file-system based routing, wat ik erg fijn vind werken. Het maakt de router visueel en met dynamische oplossingen kan je eenvoudig een overzicht met detail pagina's maken.
+
+Een nadeel aan een grote community rondom Next.js en daarmee React is dat je vaak onhandige oplossingen tegen kan komen. Daardoor vond ik het lastig om telkens de bronnen te filteren, welke wél of niet betrouwbaar zijn. Daarnaast brengt Next.js regelmatig nieuwe versies uit, wat op zichzelf goed is, maar daardoor worden veel bronnen ineens "deprecated"... Ook de manier waarop ik styling aanbreng spreekt mij nou niet bepaalt aan:
+
+```js
+import styles from "./partners.module.css"
+
+<li className={styles.website}>
+```
+En al zit het in een apart module bestandje, moet je toch de scope meegeven `.partners`.
+```css
+.partners li {
+    display: flex;
+}
+```
+Je kan ook alles in een global gooien, maar dat vind ik erg onoverzichtelijk.
+Hieraan kan ik merken dat Next.js erg draait om componenten en dus ook UI componenten. Onderdelen die je telkens hergebruikt en eigenlijk amper specifieke styling aanbrengt. Vandaar dat ze Tailwind meeleveren, maar ook dat maakt de code niet aantrekkelijker (misschien wel leesbaarder):
+
+```js
+export default function Page() {
+  return <h1 className="text-3xl font-bold underline">Hello, Next.js!</h1>
+}
+```
 
 # Content management eXperience (CX)
 
