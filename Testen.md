@@ -65,6 +65,13 @@ export default function Page() {
 }
 ```
 
+## Prepr
+
+Het aanmaken van entities gaat erg makkelijk en Prepr heeft overal wel een soort AI docent die alles aan de hand van een voorbeeld je iets uitlegt.
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/8be7a3ce-0c61-450f-99f2-45f3568db481)
+
+
 # Content management eXperience (CX)
 
 Contentmanagementervaring (CMX) is essentieel voor de productiviteit en kwaliteit van contentbeheerders. Een goede CMX maakt het eenvoudig voor contentbeheerders om de tools en technologieën die ze gebruiken te leren, gebruiken en onderhouden. Voor zowel de developer als de content beheerders moet het CMS handig in gebruik zijn en dus eigenlijk twee kanten hebben. Namelijk veel mogelijkheden om data in te delen én een duidelijke UI waarmee content beheerders hun content kunnen opstellen.
