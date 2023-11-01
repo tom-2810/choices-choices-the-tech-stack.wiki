@@ -1,3 +1,7 @@
+# Tech-stack
+
+[Next.js](https://nextjs.org/) - [Prepr](https://prepr.io/)
+
 # Inhoudsopgave
 
 * [Analyseren](https://github.com/tom-2810/choices-choices-the-tech-stack/wiki/Analyseren)
