@@ -2,6 +2,26 @@
 
 Gebruikerservaring (UX) in tech stacks en websites is essentieel, omdat het bepaalt hoe gebruikers ermee omgaan en hoe tevreden ze zijn met de ervaring. Een goede UX is gebruiksvriendelijk, efficiënt en visueel aantrekkelijk. Daarnaast hangt de User Experience erg af van de performance van de website en toegankelijkheid, wat vaak neerkomt op semantic.
 
+## Lighthouse audit
+
+![image](https://github.com/tom-2810/choices-choices-the-tech-stack/assets/112861614/ec1ccbb3-d38f-4a38-888d-e2680f9f3687)
+
+En ook zonder JavaScript krijg ik alle partners te zien. Ik had alleen wel problemen met het navigeren. Wanneer ik op de error pagina terecht kwam, kon ik niet meer terug navigeren naar de root. De url veranderde wel, maar de content `{children}` niet. Dit heb ik proberen op te lossen door bij de error pagina een `<button>` te gebruiken i.p.v. een `<Link>`. Maar dit zorgt er dan weer voor dat deze niet te gebruiken is wanneer JavaScript uitstaat, omdat dit client-side alleen werkt. Zie `'use client'`
+
+```js
+'use client'
+
+import { useRouter } from 'next/navigation'
+
+const router = useRouter()
+  function refresh() {
+    router.push('/')
+    router.refresh()
+}
+
+<button onClick={refresh}>Terug naar home</button>
+```
+
 # Developer eXperience (DX)
 
 Developer experience (DX) in tech stacks en websites verwijst naar de manier waarop ontwikkelaars werken met de tools en technologieën (tech-stack) die ze gebruiken om software te ontwikkelen. Een goede DX is essentieel voor het creëren van hoogwaardige software en het verbeteren van de productiviteit van ontwikkelaars.
