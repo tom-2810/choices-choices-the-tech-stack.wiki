@@ -76,3 +76,5 @@ Bekijk deze uitleg maar eens: [How to create a content item in Prepr](https://ww
 # Content management eXperience (CX)
 
 Contentmanagementervaring (CMX) is essentieel voor de productiviteit en kwaliteit van contentbeheerders. Een goede CMX maakt het eenvoudig voor contentbeheerders om de tools en technologieën die ze gebruiken te leren, gebruiken en onderhouden. Voor zowel de developer als de content beheerders moet het CMS handig in gebruik zijn en dus eigenlijk twee kanten hebben. Namelijk veel mogelijkheden om data in te delen én een duidelijke UI waarmee content beheerders hun content kunnen opstellen.
+
+Zoals ik hierboven al aangaf heeft Prepr veel tutorials en deze zijn te vinden op hun YouTube kanaal https://www.youtube.com/@preprcms . Voor de content beheerders is zoals de naam al doet vermoeden het beheren van de content hun grootste zorg. Daar hoort geen code bij. Prepr maakt de CX eenvoudig en biedt meerdere talen aan, waaronder Nederlands! 🎊🧀
