@@ -1,3 +1,5 @@
+Vorig jaar was ik naar CSSDay gegaan waar ik leuke en vooral veel nieuwe ontwikkelen heb meegekregen, zoals de viewtranstion API en de :has selector als if-statement te gebruiken. Deze keer kreeg ik weer de kans om mee te gaan naar Performance.now(). Deze conferentie was stukken technischer, minder visueel en vooral, zoals de naam al doet vermoeden, over optimalisatie van websites.
+
 # Tech-stack
 
 Aangezien ik Next.js binnen mijn tech-stack had gekozen als framework, was ik benieuwd naar de talk van Keerthana Krishnan. Haar onderwerp ging namelijk over: Optimizing your React Application. Ik verwachtte niet alles te kunnen begrijpen van de code, omdat ik nog maar voor zo kort ervaring heb met React code. Maar abstracte concepten en vooral de performance metrics (die ook in Lighthouse zitten) kon ik wel begrijpen.
